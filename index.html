@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OyinOlam — 300+ onlayn o'yin</title>
+<link rel="stylesheet" href="./stayle.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="logo">🎮 <b>Oyin</b>Olam</div>
+  <input id="search" type="search" placeholder="🔎 O'yin qidirish...">
+  <div class="right">
+    <button id="userBtn" class="btn">👤 Kirish</button>
+    <button id="adminBtn" class="btn ghost" title="Admin">⚙</button>
+  </div>
+</header>
+
+<nav class="chips" id="ages"></nav>
+<nav class="chips cats" id="cats"></nav>
+
+<main id="main"></main>
+
+<footer>
+  <p>© OyinOlam — o'yinlar uchun yangi maydon. Saytda o'yin nomi va o'yin vaqti sayt egasiga hisobot sifatida yuboriladi.</p>
+</footer>
+
+<!-- O'YIN OYNASI -->
+<div class="modal full" id="gameModal">
+  <div class="gbar">
+    <b id="gTitle">O'yin</b>
+    <span class="gs">Ball: <b id="gScore">0</b></span>
+    <button class="btn small" id="gFull">⛶</button>
+    <button class="btn small danger" id="gClose">✕ Yopish</button>
+  </div>
+  <div class="stagewrap">
+    <div id="stage"></div>
+    <div id="over" class="over">
+      <div class="obox">
+        <h2 id="overTitle">O'yin tugadi</h2>
+        <p>Natija: <b id="overScore">0</b></p>
+        <p class="muted">Rekord: <b id="overBest">0</b></p>
+        <button class="btn" id="replay">🔄 Qayta o'ynash</button>
+        <button class="btn ghost" id="overClose">Yopish</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- KIRISH OYNASI -->
+<div class="modal" id="loginModal">
+  <div class="box">
+    <h2>👋 Xush kelibsiz!</h2>
+    <p class="muted">O'ynash uchun akaunt nomingizni kiriting.</p>
+    <label>Ism / Nik *</label>
+    <input id="lName" maxlength="30" placeholder="Ismingizni kiriting..">
+    <label>Telegram username (ixtiyoriy)</label>
+    <input id="lTg" maxlength="40" placeholder="foydalanish uchun nik...">
+    <p class="note">ℹ️ Davom etish orqali siz o'ynagan o'yinlaringiz nomi va o'yin vaqti (boshlanish/tugash) sayt egasiga yuborilishiga rozilik bildirasiz.</p>
+    <p class="err" id="lErr"></p>
+    <div class="row">
+      <button class="btn" id="lOk">Davom etish</button>
+      <button class="btn ghost" id="lCancel">Bekor qilish</button>
+    </div>
+  </div>
+</div>
+
+<!-- ADMIN OYNASI -->
+<div class="modal" id="adminModal">
+  <div class="box wide">
+    <div class="row between">
+      <h2>⚙ Admin bo'limi</h2>
+      <button class="btn small danger" id="aClose">✕</button>
+    </div>
+    <div id="adminBody"></div>
+  </div>
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>
